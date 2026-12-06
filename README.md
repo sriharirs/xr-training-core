@@ -85,7 +85,7 @@ The learning-curve chart (completion time and errors per run) and a 90-second de
 5. In the scene, add an empty object with `RigSwitcher` and assign both rigs.
 6. Add a floor, a few cubes with `Grabbable`, and a cube with `Interactable`.
 
-To run the TurboTraining demo, open the TurboTraining scene in `Assets/TurboTraining` and press Play.
+To run the TurboTraining demo, open the TurboTraining scene in `Assets/Scenes/SampleScene.unity` and press Play.
 
 ## Quest 3 build notes
 
